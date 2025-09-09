@@ -9,7 +9,6 @@ const server = new McpServer({
   version: "1.0.0",
 });
 
-const API_KEY = process.env.ALPHA_KEY || "X6H22O7J01H6GILI";
 const BASE_URL = "https://www.alphavantage.co/query";
 
 // 주가 조회 함수
